@@ -46,4 +46,4 @@ Daily Reflection
 
 Completed the first day of my 12-week placement preparation journey. Learned fundamental concepts in DSA, Java, aptitude and technical preparation.
 
-Next Goal: Week 1 - Day 2
+Next Goal: Week 1 - Day 2 
