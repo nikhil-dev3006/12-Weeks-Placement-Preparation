@@ -37,9 +37,8 @@ Status: Completed ✅
 ## 6. Coding Problems Solved
 
 | No. | Problem Name | Platform | Solution |
-| --- | --- | --- | --- |
-| 1 | Array Traversal | Online Compiler | Java |
-| 2 | Largest Element in Array | Online Compiler | Java |
+|---|---|---|---|
+| 1 | Largest Element in Array | LeetCode | [Solve on LeetCode](https://leetcode.com/problems/largest-element-in-an-array/) |
     
 
 Daily Reflection
