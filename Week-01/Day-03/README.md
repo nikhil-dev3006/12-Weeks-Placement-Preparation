@@ -90,6 +90,7 @@ Practice answering honestly and explain what you are doing to improve.
 ## 6. Coding Problems Solved
 
 |No.| Problem Name| Platform| Solution|
+| ---| --- | ---| --- |
 |1| Move Zeroes| LeetCode 283| "View Problem" (https://leetcode.com/problems/move-zeroes/)|
 |2| Remove Element| LeetCode 27| "View Problem" (https://leetcode.com/problems/remove-element/) |
 |3| Search Insert Position| LeetCode 35| "View Problem" (https://leetcode.com/problems/search-insert-position/) |
