@@ -55,7 +55,7 @@ Practice
 | --- | --- | --- | --- |
 | 1 | Find Maximum Element | LeetCode | [View Problem](URL) |
 | 2 | Find Minimum Element | LeetCode | [View Problem](URL) |
-| 3 | Second Largest Element | LeetCode | [View Problem](URL) |
+| 3 | Third Largest Element | LeetCode | [View Problem]((https://leetcode.com/problems/third-maximum-number/description/?envType=problem-list-v2&envId=array)) |
 | 4 | Reverse an Array | Mentorpick |[View Problem](https://mentorpick.com/submissions/viewSubmission/6b224a274331ff1b8bd6ea8e) |
 | 5 | Count Even and Odd Numbers | LeetCode | [View Problem](URL) |
 
